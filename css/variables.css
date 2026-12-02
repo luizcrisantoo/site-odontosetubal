@@ -1,0 +1,9 @@
+/* Paleta da OdontoSetúbal: azul-marinho do jaleco do Dr. Adevaldo e areia */
+:root {
+  --brand: #3a5a78; --brand-strong: #2c4760; --brand-deep: #203447; --gold: #ead7b6; --accent: #b9935b; --wine: #15232f; --wine-deep: #0e1820;
+  --bg-1: #f8fafb; --bg-2: #eef3f6; --bg-3: #dde6ec; --bg-4: #2c4760; --bg-5: #253c52; --bg-6: #203447; --bg-7: #152330;
+  --text: #1c252d; --text-muted: #4a5763; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d8e2ea; --line: #e0e7ec;
+  --font-title: 'Marcellus', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
